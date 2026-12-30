@@ -12,8 +12,9 @@
 <p>You can buy packs of play chips. Google Play takes the payment; we never see your card or bank details. The game receives a payment identifier and which pack was bought, saves them on your device so the chips are delivered once, and sends us statistics about which pack was bought and its price.</p>
 <h2>Statistics and crashes</h2>
 <p>Google Firebase Analytics, Crashlytics and Remote Config tell us which machines are played, where people stop, and what went wrong in a crash. This uses an app instance identifier, the advertising identifier, device model, system version and country.</p>
+<p>PostHog, in the United States, receives a shorter list of the same events: game opened, machine opened and left, race and bonus played, free chips taken, ad shown, chip pack bought, and errors. Each event carries a random install ID made by the game, the game version and the time. PostHog uses the IP address to find the approximate location. It does not receive your name, email or advertising identifier.</p>
 <h2>How long, and deleting it</h2>
-<p>Removing the game deletes what is on your device. Google keeps the statistics for up to 14 months. To ask for deletion, write to <a href="mailto:nimdechavest@gmail.com">nimdechavest@gmail.com</a> and we will answer within 30 days.</p>
+<p>Removing the game deletes what is on your device. Google keeps the statistics for up to 14 months. PostHog keeps its events until we delete them. To ask for deletion, write to <a href="mailto:nimdechavest@gmail.com">nimdechavest@gmail.com</a> and we will answer within 30 days.</p>
 <h2>Children</h2>
 <p>Fortune City Casino Slots is meant for people of 18 and over. It is not directed to children.</p>
 <h2>Contact</h2>
